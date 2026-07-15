@@ -1,0 +1,46 @@
+{
+  "page": "Performance",
+  "description": "Fixed performance dashboard for WinTAX Performance reports.",
+  "sections": [
+    {
+      "title": "Lap time overview",
+      "plots": [
+        {"type": "best_laps", "title": "Best laps table"},
+        {"type": "lap_time", "title": "Lap time evolution"}
+      ]
+    },
+    {
+      "title": "Brake behaviour",
+      "notes": "Braking usage, aggression, efficiency and release.",
+      "plots": [
+        {"type": "line", "title": "Brake KPIs vs lap", "x": "Lap", "y": ["KPI_Brake_Usage_Avg", "Brake_Aggression_Avg", "Brake_Efficiency_Avg", "KPI_Brake_Release_Avg"]},
+        {"type": "box", "title": "Brake efficiency distribution", "y": ["Brake_Efficiency_Avg"]}
+      ]
+    },
+    {
+      "title": "Throttle / traction",
+      "notes": "Throttle use and wheelspin-related behaviour.",
+      "plots": [
+        {"type": "line", "title": "Throttle KPIs vs lap", "x": "Lap", "y": ["KPI_Throttle_Usage_Avg", "KPI_Throttle_Aggression_Avg", "Throttle_Combined_Max", "Wheelspin_Acum_Max"]},
+        {"type": "scatter", "title": "Throttle aggression vs lap time", "x": "KPI_Throttle_Aggression_Avg", "y": ["LapTime_s"]}
+      ]
+    },
+    {
+      "title": "Steering / balance",
+      "notes": "Driving smoothness and car balance metrics.",
+      "plots": [
+        {"type": "line", "title": "Steering KPIs vs lap", "x": "Lap", "y": ["KPI_Steering_Smoothness_Avg", "KPI_Steer_Integral_Avg", "Aligned_Steer_Avg"]},
+        {"type": "line", "title": "Balance KPIs vs lap", "x": "Lap", "y": ["Balance5F_Avg", "KPI_Avg_BalanceHS_Avg", "KPI_Avg_BalanceLS_Avg", "Balance_Braking_HS_Avg", "Balance_Braking_LS_Avg"]}
+      ]
+    },
+    {
+      "title": "Tyre energy",
+      "notes": "Front/rear and corner tyre energy comparison.",
+      "plots": [
+        {"type": "line", "title": "Corner lateral energy", "x": "Lap", "y": ["FL_Lat_Energy_Max", "FR_Lat_Energy_Max", "RL_Lat_Energy_Max", "RR_Lat_Energy_Max"]},
+        {"type": "line", "title": "Corner longitudinal energy", "x": "Lap", "y": ["FL_Long_Energy_Max", "FR_Long_Energy_Max", "RL_Long_Energy_Max", "RR_Long_Energy_Max"]},
+        {"type": "line", "title": "Axle energy KPIs", "x": "Lap", "y": ["F_Energy_KPI_Max", "R_Energy_KPI_Max", "F_Energy_KPI_2_Max", "R_Energy_KPI_2_Max"]}
+      ]
+    }
+  ]
+}

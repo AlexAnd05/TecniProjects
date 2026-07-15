@@ -1,0 +1,421 @@
+{
+  "area": "Driver Metrics",
+  "name": "DriverMetricsV1",
+  "grid_columns": 3,
+  "charts": [
+    {
+      "type": "Line",
+      "title": "Driver Metrics chart 1",
+      "x": "LapTime_s",
+      "y": [],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    }
+  ],
+  "driver_metric_turn_dashboard": {
+    "grid_columns": 2,
+    "charts": [
+      {
+        "title": "Braking Aggression",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Entry_BRK|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T05",
+          "T07",
+          "T08",
+          "T09",
+          "T12",
+          "T14",
+          "T15",
+          "T16"
+        ],
+        "laps": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Brake Release",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "BRK_Release|Avg",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T05",
+          "T07",
+          "T08",
+          "T09",
+          "T12",
+          "T14",
+          "T15",
+          "T16"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Mean"
+      },
+      {
+        "title": "Decceleration Ratio",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Entry_DecelG|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T04",
+          "T05",
+          "T07",
+          "T08",
+          "T09",
+          "T11",
+          "T12",
+          "T14",
+          "T15",
+          "T16",
+          "T17"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Entry Steering Usage",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Entry_Steering|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Lateral Acc",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Mid_latG|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Minimum speed",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Mid_speed|Min",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Min"
+      },
+      {
+        "title": "Steering Rate",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Mid_SteerRate|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Steer x G",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Mid_SteerxG|Avg",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Mean"
+      },
+      {
+        "title": "Exit Long Acc",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Exit_AccX|Avg",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Mean"
+      },
+      {
+        "title": "Exit Speed",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Exit_Speed|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Exit Steer Rate",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Exit_SteerRate|Max",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Max"
+      },
+      {
+        "title": "Throttle Aggression",
+        "phases": [
+          "Entry",
+          "Mid",
+          "Exit"
+        ],
+        "metric": "Exit_Throttle|Avg",
+        "show_empty": false,
+        "plot": "Aggregated line",
+        "turns": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18"
+        ],
+        "laps": [],
+        "color": "Driver",
+        "aggregation": "Mean"
+      }
+    ]
+  }
+}

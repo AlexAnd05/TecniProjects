@@ -1,0 +1,21 @@
+{
+  "page": "Driver Metrics",
+  "description": "Fixed driver-metrics dashboard. This page will populate when Driver Metrics reports are available.",
+  "sections": [
+    {
+      "title": "Driving style maps",
+      "plots": [
+        {"type": "scatter", "title": "Steering vs lateral acceleration", "x": {"name": "Steering", "candidates": ["Steering_Avg", "Aligned_Steer_Avg", "KPI_Steer_Integral_Avg"]}, "y": [{"name": "Lateral acceleration", "candidates": ["GLat_Avg", "AccY_Avg", "LatAcc_Avg"]}]},
+        {"type": "scatter", "title": "Yaw rate vs steering", "x": {"name": "Steering", "candidates": ["Steering_Avg", "Aligned_Steer_Avg"]}, "y": [{"name": "Yaw rate", "candidates": ["YawRate_Avg", "Yaw_Rate_Avg"]}]},
+        {"type": "scatter", "title": "Brake vs speed", "x": {"name": "Speed", "candidates": ["CarSpeed_Max", "Speed_Avg", "Speed_Max"]}, "y": [{"name": "Brake", "candidates": ["BrakePressure_Avg", "pBrakeF_Avg", "KPI_Brake_Usage_Avg"]}]}
+      ]
+    },
+    {
+      "title": "Driver KPI evolution",
+      "plots": [
+        {"type": "line", "title": "Throttle / brake usage", "x": "Lap", "y": ["KPI_Throttle_Usage_Avg", "KPI_Brake_Usage_Avg"]},
+        {"type": "line", "title": "Steering smoothness", "x": "Lap", "y": ["KPI_Steering_Smoothness_Avg", "KPI_Steer_Integral_Avg"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "area": "Warm Up",
+  "name": "WARMUP_V1",
+  "grid_columns": 3,
+  "charts": [
+    {
+      "type": "Line",
+      "title": "Warm Up chart 1",
+      "x": "StartTime",
+      "y": [
+        "Wheelspin_MT_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Warm Up chart 2",
+      "x": "StartTime",
+      "y": [
+        "PowerBrake_Weaving_Max_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Warm Up chart 3",
+      "x": "StartTime",
+      "y": [
+        "F_Energy_KPI_2_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Warm Up chart 4",
+      "x": "LapTime_s",
+      "y": [],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    }
+  ]
+}

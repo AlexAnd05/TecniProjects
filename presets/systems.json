@@ -1,0 +1,47 @@
+{
+  "page": "Systems",
+  "description": "Fixed system health dashboard for WinTAX Systems reports.",
+  "sections": [
+    {
+      "title": "Cooling",
+      "notes": "Water, oil and air temperature operating window.",
+      "plots": [
+        {"type": "line", "title": "Water temperature vs lap", "x": "Lap", "y": ["tWater_Min", "tWater_Avg", "tWater_Max"]},
+        {"type": "line", "title": "Oil temperature vs lap", "x": "Lap", "y": ["tOil_Min", "tOil_Avg", "tOil_Max"]},
+        {"type": "line", "title": "Air / fuel temperature vs lap", "x": "Lap", "y": ["tAir_Avg", "tFuel_Avg", "PSD_Temp_Avg"]}
+      ]
+    },
+    {
+      "title": "Pressure systems",
+      "notes": "Oil, fuel and barometric pressure checks.",
+      "plots": [
+        {"type": "line", "title": "Oil pressure vs lap", "x": "Lap", "y": ["POil_Min", "POil_Avg", "POil_Max"]},
+        {"type": "line", "title": "Fuel pressure vs lap", "x": "Lap", "y": ["pFuel_Min", "pFuel_Avg", "pFuel_Max"]},
+        {"type": "line", "title": "Fuel pump duty / pressure support", "x": "Lap", "y": ["PSD_HP1_FUEL_PUMP_Avg", "PSD_HP1_FUEL_PUMP_Max"]}
+      ]
+    },
+    {
+      "title": "Electrical / references",
+      "notes": "Battery and sensor reference voltage stability.",
+      "plots": [
+        {"type": "line", "title": "Battery voltage vs lap", "x": "Lap", "y": ["Vbatt_Corr_Min", "Vbatt_Corr_Avg", "Vbatt_Corr_Max"]},
+        {"type": "line", "title": "Reference voltages", "x": "Lap", "y": ["Vref1_Corr_Avg", "Vref2_Corr_Avg", "Vref3_Corr_Avg", "Vref4_Corr_Avg"]}
+      ]
+    },
+    {
+      "title": "Gearbox",
+      "notes": "Shift-time health and barrel movement stability.",
+      "plots": [
+        {"type": "line", "title": "Upshift time", "x": "Lap", "y": ["gbx_upshift_time_Min", "gbx_upshift_time_Avg", "gbx_upshift_time_Max"]},
+        {"type": "line", "title": "Downshift time", "x": "Lap", "y": ["gbx_downshift_time_Min", "gbx_downshift_time_Avg", "gbx_downshift_time_Max"]},
+        {"type": "line", "title": "Barrel movement", "x": "Lap", "y": ["vBarrel_Min", "vBarrel_Avg", "vBarrel_Max", "Delta_vBarrel_Avg"]}
+      ]
+    },
+    {
+      "title": "Systems check table",
+      "plots": [
+        {"type": "data_check", "title": "System min/max/mean check", "y": ["tWater_Avg", "tOil_Avg", "POil_Avg", "pFuel_Avg", "Vbatt_Corr_Avg", "gbx_upshift_time_Avg", "gbx_downshift_time_Avg"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "area": "Performance",
+  "name": "perfo_f4_v1",
+  "grid_columns": 3,
+  "charts": [
+    {
+      "type": "Line",
+      "title": "Steering Smoothness (avg)",
+      "x": "StartTime",
+      "y": [
+        "KPI_Steering_Smoothness_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": 79.0,
+      "y_max": 86.0,
+      "redlines_enabled": false,
+      "redline_min": 79.0,
+      "redline_max": 86.0
+    },
+    {
+      "type": "Line",
+      "title": "Steering Usage (avg)",
+      "x": "StartTime",
+      "y": [
+        "KPI_Steer_Integral_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": 115.0,
+      "redline_max": 125.0
+    },
+    {
+      "type": "Line",
+      "title": "General Balance",
+      "x": "StartTime",
+      "y": [
+        "Balance5F_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": true,
+      "y_min": -10.0,
+      "y_max": 10.0,
+      "redlines_enabled": false,
+      "redline_min": 30.0,
+      "redline_max": 40.0
+    },
+    {
+      "type": "Line",
+      "title": "Snaps Accu",
+      "x": "StartTime",
+      "y": [
+        "snaps_acu_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": 20.0,
+      "redline_max": 50.0
+    },
+    {
+      "type": "Line",
+      "title": "Snaps LS",
+      "x": "StartTime",
+      "y": [
+        "snaps_LS_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": 33.0,
+      "redline_max": 42.0
+    },
+    {
+      "type": "Line",
+      "title": "Snaps HS",
+      "x": "StartTime",
+      "y": [
+        "snaps_HS_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Balance Entry LS",
+      "x": "StartTime",
+      "y": [
+        "Balance_Entry_LS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Balance Mid LS",
+      "x": "StartTime",
+      "y": [
+        "Balance_Mid_LS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": 4.5,
+      "redline_max": 6.5
+    },
+    {
+      "type": "Line",
+      "title": "Balance Exit LS",
+      "x": "StartTime",
+      "y": [
+        "Balance_Exit_LS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Balance Entry HS",
+      "x": "StartTime",
+      "y": [
+        "balance_entry_HS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": 4.8,
+      "redline_max": 9.2
+    },
+    {
+      "type": "Line",
+      "title": "Balance Mid HS",
+      "x": "StartTime",
+      "y": [
+        "Balance_Mid_HS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": 90.0,
+      "y_max": 105.0,
+      "redlines_enabled": false,
+      "redline_min": 95.0,
+      "redline_max": 120.0
+    },
+    {
+      "type": "Line",
+      "title": "Balance Exit HS",
+      "x": "StartTime",
+      "y": [
+        "Balance_Exit_HS_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Throttle Aggression (avg)",
+      "x": "StartTime",
+      "y": [
+        "KPI_Throttle_Aggression_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Wheelsping Accu",
+      "x": "StartTime",
+      "y": [
+        "Wheelspin_Acum_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Coasting",
+      "x": "StartTime",
+      "y": [
+        "Coasting_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Brake Aggression",
+      "x": "StartTime",
+      "y": [
+        "Brake_Aggression_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Max Locks",
+      "x": "StartTime",
+      "y": [
+        "KPI_Locks_Front_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Brake Usage",
+      "x": "StartTime",
+      "y": [
+        "KPI_Brake_Usage_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "area": "Systems",
+  "name": "default",
+  "grid_columns": 3,
+  "charts": [
+    {
+      "type": "Line",
+      "title": "Water Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "tWater_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": 79.0,
+      "y_max": 86.0,
+      "redlines_enabled": true,
+      "redline_min": 79.0,
+      "redline_max": 86.0
+    },
+    {
+      "type": "Line",
+      "title": "Oil Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "tOil_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 115.0,
+      "redline_max": 125.0
+    },
+    {
+      "type": "Line",
+      "title": "Air Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "tAir_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 30.0,
+      "redline_max": 40.0
+    },
+    {
+      "type": "Line",
+      "title": "PSD Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "PSD_Temp_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 20.0,
+      "redline_max": 50.0
+    },
+    {
+      "type": "Line",
+      "title": "Delta Exchanger Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "Delta_Exchanger_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 33.0,
+      "redline_max": 42.0
+    },
+    {
+      "type": "Line",
+      "title": "Fuel Temp (avg)",
+      "x": "StartTime",
+      "y": [
+        "tFuel_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Barometric Pressure (avg)",
+      "x": "StartTime",
+      "y": [
+        "pBaro_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Oil Pressure (avg)",
+      "x": "StartTime",
+      "y": [
+        "POil_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 4.5,
+      "redline_max": 6.5
+    },
+    {
+      "type": "Line",
+      "title": "Fuel Pressure (avg)",
+      "x": "StartTime",
+      "y": [
+        "pFuel_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "PSD HP1 Fuel Pump (avg)",
+      "x": "StartTime",
+      "y": [
+        "PSD_HP1_FUEL_PUMP_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": true,
+      "redline_min": 4.8,
+      "redline_max": 9.2
+    },
+    {
+      "type": "Line",
+      "title": "Engine Load Request (max)",
+      "x": "StartTime",
+      "y": [
+        "EngLoad_Req_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": true,
+      "y_min": 90.0,
+      "y_max": 105.0,
+      "redlines_enabled": true,
+      "redline_min": 95.0,
+      "redline_max": 120.0
+    },
+    {
+      "type": "Line",
+      "title": "Battery Voltage (avg)",
+      "x": "StartTime",
+      "y": [
+        "Vbatt_Corr_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "FIA Throttle Safe",
+      "x": "StartTime",
+      "y": [
+        "Pedal_Security_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Gearbox Downshift KPI (avg)",
+      "x": "StartTime",
+      "y": [
+        "gbx_downshift_time_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Gearbox Upshift KPI (avg)",
+      "x": "StartTime",
+      "y": [
+        "gbx_upshift_time_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Barrel Voltage (min)",
+      "x": "StartTime",
+      "y": [
+        "vBarrel_Min"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Barrel Voltage (avg)",
+      "x": "StartTime",
+      "y": [
+        "vBarrel_Avg"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Barrel Voltage (max)",
+      "x": "StartTime",
+      "y": [
+        "vBarrel_Max"
+      ],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    },
+    {
+      "type": "Line",
+      "title": "Systems chart 19",
+      "x": "LapTime_s",
+      "y": [],
+      "color": "Driver",
+      "symbol": "None",
+      "x_limits_enabled": false,
+      "x_min": null,
+      "x_max": null,
+      "y_limits_enabled": false,
+      "y_min": null,
+      "y_max": null,
+      "redlines_enabled": false,
+      "redline_min": null,
+      "redline_max": null
+    }
+  ]
+}

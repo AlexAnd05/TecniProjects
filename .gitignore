@@ -1,0 +1,29 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Tooling and editor state
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Local configuration and generated timing data
+config/team_drivers.csv
+timing_context/*.csv
+
+# Temporary and exported artifacts
+*.tmp
+*.log
+outputs/
+

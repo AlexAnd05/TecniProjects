@@ -1,0 +1,34 @@
+{
+  "page": "Warm Up",
+  "description": "Fixed warm-up dashboard for WinTAX Warm Up reports.",
+  "sections": [
+    {
+      "title": "Warm-up progression",
+      "plots": [
+        {"type": "lap_time", "title": "Lap time evolution - warm-up"},
+        {"type": "line", "title": "Power brake / weaving", "x": "Lap", "y": ["PowerBrake_Weaving_Max_Min", "PowerBrake_Weaving_Max_Avg", "PowerBrake_Weaving_Max_Max"]}
+      ]
+    },
+    {
+      "title": "Lateral tyre energy",
+      "plots": [
+        {"type": "line", "title": "Corner lateral energy avg", "x": "Lap", "y": ["FL_Lat_Energy_Avg", "FR_Lat_Energy_Avg", "RL_Lat_Energy_Avg", "RR_Lat_Energy_Avg"]},
+        {"type": "line", "title": "Corner lateral energy KPI", "x": "Lap", "y": ["FL_Lat_Energy_KPI_Avg", "FR_Lat_Energy_KPI_Avg", "RL_Lat_Energy_KPI_Avg", "RR_Lat_Energy_KPI_Avg"]}
+      ]
+    },
+    {
+      "title": "Longitudinal tyre energy",
+      "plots": [
+        {"type": "line", "title": "Corner longitudinal energy avg", "x": "Lap", "y": ["FL_Long_Energy_Avg", "FR_Long_Energy_Avg", "RL_Long_Energy_Avg", "RR_Long_Energy_Avg"]},
+        {"type": "line", "title": "Corner longitudinal energy KPI", "x": "Lap", "y": ["FL_Long_Energy_KPI_Avg", "FR_Long_Energy_KPI_Avg", "RL_Long_Energy_KPI_Avg", "RR_Long_Energy_KPI_Avg"]}
+      ]
+    },
+    {
+      "title": "Warm-up correlations",
+      "plots": [
+        {"type": "scatter", "title": "Lateral vs longitudinal front energy", "x": "FL_Lat_Energy_Avg", "y": ["FL_Long_Energy_Avg"]},
+        {"type": "scatter", "title": "Rear lateral vs rear longitudinal energy", "x": "RL_Lat_Energy_Avg", "y": ["RL_Long_Energy_Avg"]}
+      ]
+    }
+  ]
+}
